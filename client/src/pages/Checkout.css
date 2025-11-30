@@ -1,0 +1,39 @@
+.checkout-form {
+  max-width: 800px;
+  margin: 30px auto;
+}
+
+.checkout-section {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.checkout-section h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.checkout-section label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.checkout-section textarea {
+  margin-top: 10px;
+}
+
+.checkout-section input[type="radio"] {
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.checkout-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
